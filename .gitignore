@@ -43,11 +43,7 @@ jspm_packages
 .pnpm-store
 
 # VS Code
-.vscode/*
 !.vscode/extensions.json
-.vscode/tasks.json
-.vscode/launch.json
-.vscode/settings.json
 
 # IDEs and editors
 .idea
@@ -81,12 +77,9 @@ jspm_packages
 .yarn-integrity
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
-.env.*
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -114,3 +107,4 @@ temp/
 
 # macOS
 .DS_Store
+config.bat
